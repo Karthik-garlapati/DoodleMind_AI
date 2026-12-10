@@ -1,0 +1,9 @@
+.venv
+dataset
+training
+database
+node_modules
+.git
+__pycache__
+*.py[cod]
+*.db

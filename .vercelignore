@@ -1,0 +1,16 @@
+.venv
+.vercel
+.env*
+.wrangler
+__pycache__
+*.py[cod]
+dataset
+training
+database
+node_modules
+worker
+migrations
+Dockerfile
+.dockerignore
+wrangler.jsonc
+package-lock.json
